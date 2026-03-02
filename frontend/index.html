@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <h1>Todo Application</h1>
+
+    <!-- Register Card -->
+    <div class="card" id="registerCard">
+        <h2>Register</h2>
+
+        <input type="email" id="remail" placeholder="Enter Email">
+        <input type="password" id="rpass" placeholder="Enter Password">
+
+        <button onclick="registerUser()">Register</button>
+
+        <p id="registerMessage"></p>
+
+        <p class="switchText">
+            Already have an account?
+            <span onclick="showLogin()">Login</span>
+        </p>
+    </div>
+
+    <!-- Login Card -->
+    <div class="card" id="loginCard" style="display:none;">
+        <h2>Login</h2>
+
+        <input type="email" id="lemail" placeholder="Enter Email">
+        <input type="password" id="lpass" placeholder="Enter Password">
+
+        <button onclick="loginUser()">Login</button>
+
+        <p id="loginMessage"></p>
+
+        <p class="switchText">
+            Don’t have an account?
+            <span onclick="showRegister()">Register</span>
+        </p>
+    </div>
+
+    <!-- Todo Section -->
+    <div class="card" id="todoSection" style="display:none;">
+        <h2>Create Todo</h2>
+
+        <input type="text" id="todoTitle" placeholder="Enter Title">
+        <input type="text" id="todoDescription" placeholder="Enter Description">
+
+        <button onclick="createTodo()">Create Todo</button>
+
+        <p id="todoMessage"></p>
+
+        <h2>All Todos</h2>
+
+        <button onclick="getTodos()">Load Todos</button>
+
+        <ul id="todoList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
